@@ -36,4 +36,5 @@ A treasure-hunt quiz game built for the TV: pick a subject and year level, sail 
 
 ## Version
 
+- **v1.0.1** — APK 115,422 bytes, SHA-256 `45bc1096942fc2386208c44395e1a181f967e5984d2df85366905893a35e131c` (auto-update: checks latest release once a day, prompts to install)
 - **v1.0.0** — APK 107,230 bytes, SHA-256 `7610c6f17e9ed41798a754a023f4d3fae9e55403b66cc6884c704b6df5d06189`
